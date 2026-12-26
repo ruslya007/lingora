@@ -1,0 +1,194 @@
+[
+  {
+    "id": 19,
+    "slug": "apple",
+    "words": [
+      "jablko",
+      "яблоко",
+      "Apfel",
+      "apple",
+      "pomme",
+      "mela"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "orange",
+    "words": [
+      "pomeranč",
+      "апельсин",
+      "Orange",
+      "orange",
+      "orange",
+      "arancia"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "bread",
+    "words": [
+      "chléb",
+      "хлеб",
+      "Brot",
+      "bread",
+      "pain",
+      "pane"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "cheese",
+    "words": [
+      "sýr",
+      "сыр",
+      "Käse",
+      "cheese",
+      "fromage",
+      "formaggio"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "coffee",
+    "words": [
+      "káva",
+      "кофе",
+      "Kaffee",
+      "coffee",
+      "café",
+      "caffè"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "milk",
+    "words": [
+      "mléko",
+      "молоко",
+      "Milch",
+      "milk",
+      "lait",
+      "latte"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "egg",
+    "words": [
+      "vejce",
+      "яйцо",
+      "Ei",
+      "egg",
+      "œuf",
+      "uovo"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "cup",
+    "words": [
+      "šálek",
+      "чашка",
+      "Tasse",
+      "cup",
+      "tasse",
+      "tazza"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "cake",
+    "words": [
+      "dort",
+      "торт",
+      "Torte",
+      "cake",
+      "gâteau",
+      "torta"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "ice-cream",
+    "words": [
+      "zmrzlina",
+      "мороженое",
+      "Eis",
+      "ice cream",
+      "glace",
+      "gelato"
+    ]
+  },
+  {
+    "id": 111,
+    "slug": "book",
+    "words": [
+      "kniha",
+      "книга",
+      "Buch",
+      "book",
+      "livre",
+      "libro"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "traffic-light",
+    "words": [
+      "semafor",
+      "светофор",
+      "Ampel",
+      "traffic light",
+      "feu de circulation",
+      "semaforo"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "house",
+    "words": [
+      "dům",
+      "дом",
+      "Haus",
+      "house",
+      "maison",
+      "casa"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "table",
+    "words": [
+      "stůl",
+      "стол",
+      "Tisch",
+      "table",
+      "table",
+      "tavolo"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "chair",
+    "words": [
+      "židle",
+      "стул",
+      "Stuhl",
+      "chair",
+      "chaise",
+      "sedia"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "bed",
+    "words": [
+      "postel",
+      "кровать",
+      "Bett",
+      "bed",
+      "lit",
+      "letto"
+    ]
+  }
+]
